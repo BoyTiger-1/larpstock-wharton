@@ -1,4 +1,3 @@
-::: {custom-style="Title Block"}
 Final Report
 
 **Operating Reserve & No Gambles**
@@ -16,11 +15,6 @@ Team WInS username: Edgar2-10477625
 2026–2027 Wharton Global High School Investment Competition
 
 December 2026
-:::
-
-```{=openxml}
-<w:p><w:r><w:br w:type="page"/></w:r></w:p>
-```
 
 # Portfolio Implementation 
 
@@ -59,7 +53,7 @@ The reserve was bought in the first full week of trading. As WInS does not list 
 
 ### Diversification 
 
-Our stock holdings are diversified across regions, but not evenly. We have a few index funds covering the U.S., developed and emerging markets, along with Adobe and Pearson which make up 3.3% of the portfolio. However, we didn't reach the ideal mix. The lock-in was tested by only buying in U.S. stock, meaning we have 44% developed and 31% U.S. We also have both SPY and VOO in the portfolio as we bought these first to learn the platform. Ideally in Laura's portfolio we would have 55% U.S., 35% developed and 10% emerging with no individual companies making up more than 5% of the portfolio.
+Our stock holdings are diversified across regions, but not evenly. We have a few index funds covering the U.S., developed and emerging markets, along with Adobe and Pearson which make up 3.3% of the portfolio. However, we didn't reach the ideal mix. The lock-in was tested by selling only U.S. stock, so counting Adobe as U.S. and Pearson as developed, our stock holdings are 37% U.S., 51% developed and 12% emerging. We also have both SPY and VOO in the portfolio as we bought these first to learn the platform. Ideally in Laura's portfolio we would have 55% U.S., 35% developed and 10% emerging with no individual companies making up more than 5% of the portfolio.
 
 ### Outcomes 
 
@@ -92,11 +86,7 @@ Table 3 compares our portfolio to the IPS. Where we fell short was the stock si
 | About a third in stock funds            | 25% in stocks                            | Partly  |
 | Shift stocks to Treasuries from 2029    | Sold 53 VTI for 912 IBTM (Dec. 2032)     | Tested  |
 | Top up reserve if it falls short        | Four top-up buys on October 6            | Met     |
-| Spread across U.S., developed, emerging | All three held; 44% developed, 31% U.S.  | Partly  |
-
-```{=openxml}
-<w:p><w:r><w:br w:type="page"/></w:r></w:p>
-```
+| Spread across U.S., developed, emerging | 37% U.S., 51% developed, 12% emerging    | Partly  |
 
 # Integrated Recommendation & Reflection 
 
@@ -104,15 +94,15 @@ Laura has two goals that need different tools. The ten operating payments are fi
 
 For the long term analysis, we used Laura's real contributions. She contributes \$300,000 in January 2027 and \$150,000 in January 2028. All the cash flows occur at the start of the year (Wharton Global Youth Program, 2026a). We priced the Treasuries using the yield curve on November 5, 2026. This ranged from 4.28% (1 yr) to 5.27% (20 yr) (Board of Governors of the Federal Reserve System, 2026). We assumed the stocks would have a median return of 6% with volatility of 16%. This is lower than J.P. Morgan's 7.5% forecast for U.S. large caps (J.P. Morgan Asset Management, 2026). It is also close to the median of the ranges provided by Vanguard (Vanguard, 2026). We simulated 200,000 scenarios. For each year, a return was generated for the stocks:
 
-![Equation 1](eq/e1.png){width="4.45in"} (1)
+$$\ln(1+r_t)=\ln(1.06)+0.16\,\varepsilon_t,\qquad \varepsilon_t\sim t_5\ \text{(fat tails, variance}=1\text{)}.$$
 
-The short term interest rate fluctuates around 4% however can fall to zero. Treasury bills only gave a return of 0.36% in 2020 and 0.04% in 2021 (Damodaran, 2026). We assumed the stock returns and interest rates were independent. Treasuries also don't have any risk of default.
+Short-term rates follow a Vasicek process that starts at 4.2% and reverts toward 4% at 15% a year, with 1-point yearly volatility and a floor of zero. Treasury bills only gave a return of 0.36% in 2020 and 0.04% in 2021 (Damodaran, 2026). We assumed the stock returns and interest rates were independent. Treasuries also don't have any risk of default.
 
 ## Operating Reserve 
 
 As the payments are a fixed dollar amount, we use a Treasury to match each payment. The amount paid for a holding bought *T* years before the payment date with yield *y*~T~ is:
 
-![Equation 2](eq/e2.png){width="1.10in"} (2)
+$$c_T=\frac{50{,}000}{(1+y_T)^{T}}.$$
 
 This means in January 2027 we buy 6 holdings to cover the 2033–2038 payments. This costs \$202,401. In January 2028 we buy 4 holdings to cover the 2039–2042 payments. This costs \$109,504 (Table 4). We can buy all 10 holdings on WInS. This leaves roughly \$138,000 (or 31% of Laura's overall) to be invested in stocks for the facility contribution.
 
@@ -120,31 +110,31 @@ This means in January 2027 we buy 6 holdings to cover the 2033–2038 payments. 
 
 *Recommended Value for Operating Reserve*
 
-| Payment                                     | Instrument on WInS                                  | Buy  | Yield | Cost      |
-|:--------------------------------------------|:----------------------------------------------------|:-----|:------|:----------|
-| *Bought with the \$300,000 in January 2027* |                                                     |      |       |           |
-| Jan 2033                                    | iBonds Dec 2032 Treasury ETF (IBTM)                 | 2027 | 4.64% | \$38,077  |
-| Jan 2034                                    | iBonds Dec 2033 Treasury ETF (IBTO)                 | 2027 | 4.70% | \$36,253  |
-| Jan 2035                                    | iBonds Dec 2034 Treasury ETF (IBTP)                 | 2027 | 4.75% | \$34,502  |
-| Jan 2036                                    | iBonds Dec 2035 Treasury ETF (IBTQ)                 | 2027 | 4.79% | \$32,807  |
-| Jan 2037                                    | Treasury Bond 4.500%, Feb 2036                      | 2027 | 4.84% | \$31,167  |
-| Jan 2038                                    | Treasury Bond 4.750%, Feb 2037                      | 2027 | 4.88% | \$29,595  |
-| *Bought with the \$150,000 in January 2028* |                                                     |      |       |           |
-| Jan 2039                                    | Treasury Bond 4.500%, May 2038                      | 2028 | 4.88% | \$29,595  |
-| Jan 2040                                    | Treasury Bond 4.500%, Aug 2039                      | 2028 | 4.93% | \$28,078  |
-| Jan 2041                                    | Treasury Bond 4.250%, Nov 2040                      | 2028 | 4.97% | \$26,618  |
-| Jan 2042                                    | Treasury Bond 3.125%, Nov 2041                      | 2028 | 5.01% | \$25,213  |
-| *Set aside in January 2033*                 |                                                     |      |       |           |
-| All                                         | Reinvestment cushion in a 0 to 3 month Treasury ETF | 2033 |       | \$11,486  |
-| Total                                       | About \$422,000 in value by January 2033            |      |       | \$323,391 |
+| Payment                                     | Instrument on WInS                                      | Buy  | Yield | Cost      |
+|:--------------------------------------------|:--------------------------------------------------------|:-----|:------|:----------|
+| *Bought with the \$300,000 in January 2027* |                                                         |      |       |           |
+| Jan 2033                                    | iBonds Dec 2032 Treasury ETF (IBTM)                     | 2027 | 4.64% | \$38,077  |
+| Jan 2034                                    | iBonds Dec 2033 Treasury ETF (IBTO)                     | 2027 | 4.70% | \$36,253  |
+| Jan 2035                                    | iBonds Dec 2034 Treasury ETF (IBTP)                     | 2027 | 4.75% | \$34,502  |
+| Jan 2036                                    | iBonds Dec 2035 Treasury ETF (IBTQ)                     | 2027 | 4.79% | \$32,807  |
+| Jan 2037                                    | Treasury Bond 4.500%, Feb 2036                          | 2027 | 4.84% | \$31,167  |
+| Jan 2038                                    | Treasury Bond 4.750%, Feb 2037                          | 2027 | 4.88% | \$29,595  |
+| *Bought with the \$150,000 in January 2028* |                                                         |      |       |           |
+| Jan 2039                                    | Treasury Bond 4.500%, May 2038                          | 2028 | 4.88% | \$29,595  |
+| Jan 2040                                    | Treasury Bond 4.500%, Aug 2039                          | 2028 | 4.93% | \$28,078  |
+| Jan 2041                                    | Treasury Bond 4.250%, Nov 2040                          | 2028 | 4.97% | \$26,618  |
+| Jan 2042                                    | Treasury Bond 3.125%, Nov 2041                          | 2028 | 5.01% | \$25,213  |
+| *Set aside in January 2033*                 |                                                         |      |       |           |
+| All                                         | Reinvestment buffer in SGOV (0 to 3 month Treasury ETF) | 2033 |       | \$11,486  |
+| Total                                       | About \$422,000 in value by January 2033                |      |       | \$323,391 |
 
 *Note.* Cost is with today's yield curve. The low coupon bond was chosen for 2042 as there is less interest to reinvest.
 
 ### Recommendations for Operating Reserve 
 
-We recommend Laura's operating reserve is worth approximately \$422,000 at the start of 2033. This consists of 10 Treasury holdings, worth roughly \$411,000 with the current yield curve. An additional \$11,500 is added as a buffer in a short term Treasury ETF. As STRIPS are not allowed, any Treasuries purchased will have interest paid before maturity. This interest must be reinvested therefore if rates fall, the interest earned will be less than planned. We have added a buffer to cover the case where all interest from 2033–2042 is reinvested at 0%. Before 2033, we will monitor the funded ratio each January:
+We recommend Laura's operating reserve is worth approximately \$422,000 at the start of 2033. This consists of 10 Treasury holdings, worth roughly \$411,000 with the current yield curve. An additional \$11,500 is added as a buffer in SGOV, a 0 to 3 month Treasury ETF. As STRIPS are not allowed, any Treasuries purchased will have interest paid before maturity. This interest must be reinvested therefore if rates fall, the interest earned will be less than planned. We have added a buffer to cover the case where all interest from 2033–2042 is reinvested at 0%. Before 2033, we will monitor the funded ratio each January:
 
-![Equation 3](eq/e3.png){width="4.07in"} (3)
+$$FR_t=\frac{\text{market value of reserve in year } t}{\sum_{k}50{,}000\,(1+y_{k,t})^{-(k-t)}\ \text{for all remaining payments}}.$$
 
 If this is less than 1, we will top-up the reserve from the stock portion. In our simulations this was roughly \$2,300 in the median case and \$6,100 in the 90th percentile.
 
@@ -158,39 +148,39 @@ Once the operating reserve has been built, there isn't much to consider (Figure�
 
 ![](fig1.png){width="90%"}
 
-*Note.* (a) Median simulation outcome. % indicates proportion of facility money invested in Treasuries. (b) Value of reserve each January with current yield curve including buffer.
+*Note.* (a) Median path; % is the market-value share of facility money in locked Treasuries. (b) Reserve at today's curve, buffer included.
 
 ### High Level of Certainty 
 
-We defined a high level of certainty as having at least a 99% chance of paying all 10 payments using only the reserve. Additionally, we must be able to pay all 10 payments even if the interest rate stays at 0% throughout the decade. Our reserve met both these criteria (Table 5). If the money was instead invested in a 60/40 portfolio, only 66% of the simulations paid all 10 payments. This is because there is no time to recover from a poor market.
+We defined a high level of certainty as having at least a 99% chance of paying all 10 payments using only the reserve. Additionally, we must be able to pay all 10 payments even if all interest is reinvested at 0% throughout the decade. Our reserve met both these criteria (Table 5). If the money was instead invested in a 60/40 portfolio, only 66% of the simulations paid all 10 payments. This is because there is no time to recover from a poor market.
 
 **Table 5**
 
 *Probability of Paying All 10 Payments*
 
-| How the payment money is invested            | All ten paid |
-|:---------------------------------------------|:-------------|
-| *Our matched Treasury reserve*               |              |
-| Base case                                    | 100.0%       |
-| Rates two points lower                       | 100.0%       |
-| Rates two points higher                      | 99.6%        |
-| Rates at 0% for all ten years (one scenario) | Yes          |
-| *The same dollars invested differently*      |              |
-| 40% stocks, 60% bonds                        | 67.4%        |
-| 60% stocks, 40% bonds                        | 66.4%        |
-| 100% stocks                                  | 61.7%        |
+| How the payment money is invested       | All ten paid |
+|:----------------------------------------|:-------------|
+| *Our matched Treasury reserve*          |              |
+| Base case                               | 100.0%       |
+| Rates two points lower                  | 100.0%       |
+| Rates two points higher                 | 99.6%        |
+| Reinvestment at 0% for all ten years    | Yes          |
+| *The same dollars invested differently* |              |
+| 40% stocks, 60% bonds                   | 67.4%        |
+| 60% stocks, 40% bonds                   | 66.4%        |
+| 100% stocks                             | 61.7%        |
 
-*Note.* 200,000 simulations. Alternative scenarios also receive the \$13,800 our reserve gets by 2033 (the buffer plus median top-ups).
+*Note.* 200,000 simulations. Alternatives also receive the \$13,800 our reserve gets by 2033 (buffer plus median top-up). The 0.4% of failures with rates two points higher are paths where rates later fall to about 2%, so the 2028 bonds' larger coupons earn less than the buffer assumes. The buffer includes the iBonds' 0.07% yearly fee.
 
 ## Responsible Facility Contribution 
 
-Between 2029 and 2031 we will invest an increasing proportion (θ~t~) of the value of the stocks (*S*~t~) into Treasuries maturing in December 2032. Once invested it will stay in Treasuries:
+Between 2029 and 2031 we will lock an increasing proportion (θ~t~) of the facility money into Treasuries maturing in December 2032. Once invested it will stay in Treasuries:
 
-![Equation 4](eq/e4.png){width="4.58in"} (4)
+$$L_t=\max\{L_{t-1},\ \theta_t S_t\},\qquad (\theta_{2029},\theta_{2030},\theta_{2031})=(0.30,\,0.50,\,0.70).$$
 
-In January 2033 we recommend Laura makes a contribution of 80% of the remaining amount (*R*~2033~). However this should never be less than the locked amount:
+Here *S*~t~ is the facility money's January market value (stocks plus locked Treasuries) and *L*~t~ is what the locked Treasuries pay at maturity. At market value the locked share is lower, about 64% in 2031 (Figure 1a), as they have not matured yet. In January 2033 we recommend Laura makes a contribution of 80% of the remaining amount (*R*~2033~). However this should never be less than the locked amount:
 
-![Equation 5](eq/e5.png){width="3.51in"} (5)
+$$G_{2033}=\max\{L_{2031},\ 0.8\,(R_{2033}-K)\},\quad K=\text{buffer}+\text{top-up}.$$
 
 The remaining 20% (roughly \$35,000 in the median case) will stay with Laura to cover any overruns in costs, extra operating expenses and personal expenses. In our simulations the contribution was \$140,000 in the median case, \$99,000 in the 10th percentile and \$199,000 in the 90th percentile (Figure 2b). By keeping 30% the median drops to \$125,000 and keeping 10% increases it to \$158,000. We only kept 20% as \$35,000 is roughly equal to one year of operating support.
 
@@ -202,15 +192,15 @@ By locking in some of the facility money, we have increased the 5th percentile c
 
 ![](fig2.png){width="90%"}
 
-*Note.* (b) Shows our lock-in vs if money was kept in stocks.
+*Note.* (a) Locked Treasuries at market value; shading marks the lock-in years. (b) Our lock-in vs the same money left in stocks.
 
 ## Range for Co-sponsors in 2031 
 
 In January 2031, after the final lock-in step, Laura should announce her contribution range. This is done using:
 
-![Equation 6](eq/e6.png){width="4.28in"} (6)
+$$\text{low}=5{,}000\left\lfloor \frac{L_{2031}}{5{,}000}\right\rfloor,\qquad \text{high}=5{,}000\left\lceil \frac{Q_{0.9}\!\left(G_{2033}\mid 2031\right)}{5{,}000}\right\rceil.$$
 
-where *Q*~0.9~ is the 90th percentile of Laura's contribution based on known information in 2031. In the median case this means Laura should provide a contribution range of between \$115,000 and \$160,000. We are roughly 90% confident Laura's contribution in 2033 will fall within this range. In our simulations, less than 0.1% of cases dropped below the lower bound and 92% were within the upper bound. We have stated 90% as our model is simpler than real markets. Table 6 shows the range provided by the equation for various market scenarios.
+where *Q*~0.9~ is the 90th percentile of Laura's contribution given 2031 information, found by applying the 90th percentile of two-year stock growth (47%) and subtracting the median top-up plus buffer (\$13,805). In the median case the range is \$115,000 to \$160,000, and we are roughly 90% confident Laura's 2033 contribution will fall within it. In our simulations, 92% were at or below the upper bound, and under 0.1% fell below the lower bound, only when the top-up and buffer cost more than the remaining stocks and used locked money. We state 90% as our model is simpler than real markets (Table 6).
 
 **Table 6**
 
@@ -228,7 +218,7 @@ where *Q*~0.9~ is the 90th percentile of Laura's contribution based on known inf
 
 ## Factors Affecting Values 
 
-Before 2031 the stock returns will determine the lower bound. Between 2031 and 2033 the stock returns will only affect the upper bound. By this point roughly 64% of the facility money has been invested in Treasuries. Interest rates mainly affect the reserve purchase in January 2028. If the rate drops by 2 points before this date, the final 4 holdings in the reserve will cost roughly \$29,600 more. This will come out of the facility side. Table 7 shows our stress tests from our IPS. All 10 payments were paid in all scenarios and all contributions in 2033 fell within the range Laura would have declared in 2031. In the example, even if the stock market drops by 37% in 2032, Laura will still contribute \$119,000 (above the lower bound of \$115,000).
+Before 2031 the stock returns will determine the lower bound. Between 2031 and 2033 the stock returns will only affect the upper bound. By then about 64% of the facility money's market value is in Treasuries. Interest rates mainly matter for the January 2028 purchase: if rates drop 2 points before then, the last 4 holdings cost roughly \$29,600 more, taken from the facility side. In our IPS stress tests (Table 7), all 10 payments were made and every 2033 contribution fell within the range declared in 2031.
 
 **Table 7**
 
@@ -244,13 +234,13 @@ Before 2031 the stock returns will determine the lower bound. Between 2031 and 2
 | *Interest rate shocks*                 |          |                        |           |
 | Rates two points lower from 2028       | All paid | \$90,000 to \$120,000  | \$101,025 |
 | Rates two points higher from 2028      | All paid | \$135,000 to \$195,000 | \$171,113 |
-| Rates at 0% for the whole decade       | All paid | \$115,000 to \$160,000 | \$132,029 |
+| Reinvestment at 0% all decade          | All paid | \$115,000 to \$160,000 | \$132,029 |
 | *Both at once*                         |          |                        |           |
 | 2027 crash and rates two points lower  | All paid | \$55,000 to \$70,000   | \$59,491  |
 
 *Note.* Historical returns from Damodaran (2026). All gifts in 2033 fall within the range declared.
 
-Inflation doesn't affect the payments as they are a fixed dollar amount. However it does reduce how much the facility contribution can buy. A \$140,000 contribution in 2033 is only worth \$122,000 today (2% inflation) and \$106,000 (4% inflation). Taiwan's central bank expects inflation to be 2.03% in 2026 and 1.83% in 2027 (Pan & Kao, 2026). However construction costs can increase quicker. Exchange rates are also a risk. The contribution is in USD however the facility will be built in New Taiwan Dollars. If the New Taiwan Dollar increases by 10%, Laura's contribution will buy roughly 9% less than it should. We can't hedge this well with the investments allowed so we recommend stating the range in USD and explaining the currency risk to the co-sponsors.
+Inflation doesn't affect the fixed payments, but it reduces what the facility contribution can buy. A \$140,000 contribution in 2033 is only worth \$122,000 today (2% inflation) and \$106,000 (4% inflation). Taiwan's central bank expects about 2% inflation (Pan & Kao, 2026), but construction costs can rise faster. Exchange rates are also a risk, as the contribution is in USD but the facility will be built in New Taiwan Dollars. If the New Taiwan Dollar increases by 10%, Laura's contribution will buy roughly 9% less than it should. We can't hedge this well with the investments allowed so we recommend stating the range in USD and explaining the currency risk to the co-sponsors.
 
 ## Checklist for Laura's Managers Before 2031 & 2033 
 
@@ -270,7 +260,7 @@ Inflation doesn't affect the payments as they are a fixed dollar amount. However
 
 ## Language for Co-Sponsors 
 
-We wrote the following paragraph to put in Laura's fundraising documents. The numbers should be updated in January 2031.
+We wrote this paragraph for Laura's fundraising documents; the numbers should be updated in January 2031.
 
 > I plan on contributing between \$115,000 and \$160,000 towards building the residency in 2033. The first \$115,000 is locked into U.S. Treasury Bonds maturing before the residency opens, so it is not influenced by the stock market. The final amount will depend on how the market performs over the next 2 years. My advisors estimate there is roughly a 90% chance it will fall within this range. If the market performs well, it may be higher.
 >
@@ -278,17 +268,13 @@ We wrote the following paragraph to put in Laura's fundraising documents. The nu
 
 ## Team Reflection 
 
-We started out treating the competition as a contest to earn the highest return. Reading the case more closely changed that. Laura's ten payments are fixed and cannot depend on outside money, and the number she gives co-sponsors in 2031 has to hold up two years later. Our question became how much risk each part of her money could carry.
+We started out treating the competition as a contest to earn the highest return, but reading the case closely changed that. Laura's ten payments are fixed and cannot depend on outside money, and the number she gives co-sponsors in 2031 has to hold up two years later. Our question became how much risk each part of her money could carry.
 
-Our biggest disagreement was whether to add large AI and technology stocks to the growth portfolio. Our research showed Tesla trading at roughly 159 times expected earnings (24/7 Wall St., 2026), and the largest technology companies already made up about a third of the S&P 500, which we owned through our index funds (SimianX, 2026). We concluded that adding them would increase concentration risk without improving Laura's outcome, so we focused on the structure of the plan instead.
+Our biggest disagreement was whether to add large AI and technology stocks to the growth portfolio. Our research showed Tesla trading at roughly 159 times expected earnings (24/7 Wall St., 2026), and we already owned the largest technology companies through our index funds. Adding them would raise concentration risk without improving Laura's outcome, so we focused on the plan's structure instead.
 
-Our mistakes also shaped the final plan. We placed our first trades before settling on a strategy, which is why the portfolio holds two funds that track the same index. We then sized our first Treasury purchases using an outdated price, left the reserve about \$6,300 short, and corrected it with four purchases the next day. That error is the reason the January funded-ratio check is part of our recommendation. When technology stocks moved sharply in late October, we chose not to trade, because it would have been a bet on short-term prices rather than part of Laura's plan.
+Our mistakes also shaped the final plan. We placed our first trades before settling on a strategy, which is why the portfolio holds two funds that track the same index. We then sized our first Treasury purchases using an outdated price, left the reserve about \$6,300 short, and corrected it with four purchases the next day. That error is why our plan includes the January funded-ratio check. When technology stocks swung in late October, we chose not to trade, since that would have been a bet on short-term prices.
 
-Our last change came while writing this report. Because individual STRIPS are not permitted, the interest from our Treasuries has to be reinvested at future rates that could be lower, so we added the reinvestment buffer.
-
-```{=openxml}
-<w:p><w:r><w:br w:type="page"/></w:r></w:p>
-```
+Finally, since STRIPS are not allowed, we added the reinvestment buffer.
 
 # References 
 
@@ -298,11 +284,9 @@ Board of Governors of the Federal Reserve System. (2026, November 6). *Selected 
 
 Damodaran, A. (2026). *Historical returns on stocks, bonds and bills: 1928–2025* \[Data set\]. NYU Stern School of Business. <https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html>
 
-J.P. Morgan Asset Management. (2026, October 19). *J.P. Morgan releases 2027 Long-Term Capital Market Assumptions projecting 7.0% return for 60/40 portfolio over 10–15 years* \[Press release\]. <https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-releases-2027-long-term-capital-market-assumptions/>
+J.P. Morgan Asset Management. (2026). *2027 long-term capital market assumptions: Executive summary*. <https://am.jpmorgan.com/sg/en/asset-management/institutional/insights/portfolio-insights/ltcma/executive-summary/>
 
 Pan, T., & Kao, E. (2026, October 28). Taiwan inflation could rise if energy subsidies end: Central bank. *Focus Taiwan*. <https://focustaiwan.tw/business/202610280018>
-
-SimianX. (2026). *The Magnificent 7 in 2026: Weights and concentration risk*. <https://www.simianx.ai/stories/the-magnificent-7-in-2026-weights-concentration-risk>
 
 Stock-Trak. (2026). *WInS portfolio simulation: Account Edgar2-10477625 positions, portfolio summary, and transaction history* \[Unpublished platform data\]. Wharton Global Youth Program.
 

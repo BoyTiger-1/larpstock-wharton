@@ -16,6 +16,8 @@ Team Larpstock's work on the Laura Gao case. The Final Report is due **Friday, D
 | `docs/deliverables/` | What we already submitted: the IPS and the Trading Notes Analysis. |
 | `docs/competition/` | Wharton's case study, the Final Report requirements and the IPS instructions. |
 | `data/` | WInS data: every transaction, the trading notes, and the final account summary. |
+| `analysis/` | The simulation (`model.py`, 200,000 paths, seed 2026) that produced every simulated number, `sens.py` for the sensitivity checks, and `make_figures.py` for Figures 1 and 2. |
+| `tools/` | `make_copies.py` rebuilds `docs/report_text.md` and the Word export from `main.tex`. |
 | `CHECKLIST.md` | Every competition requirement and where the report meets it. |
 | `EDITING.md` | How to change the report without breaking the rules or the page limit. |
 
@@ -35,6 +37,15 @@ pdflatex main.tex
 ```
 
 Run it twice so the page numbers settle. Then copy `report/main.pdf` to `exports/Larpstock_Final_Report.pdf`.
+
+**Rerunning the model and figures:**
+
+```bash
+cd analysis
+python model.py        # writes out2.json, fan.json, C.npy, C0.npy
+python sens.py         # 5% / 7.5% returns and 70% / 90% gift shares
+python make_figures.py # writes report/figures/fig1.pdf and fig2.pdf
+```
 
 ## Before you push a change
 

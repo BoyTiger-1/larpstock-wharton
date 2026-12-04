@@ -6,3 +6,5 @@
 *.fdb_latexmk
 report/main.pdf
 .DS_Store
+tools/_build/
+__pycache__/
