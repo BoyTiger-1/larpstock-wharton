@@ -44,7 +44,7 @@ Run it twice so the page numbers settle. Then copy `report/main.pdf` to `exports
 cd analysis
 python model.py        # writes out2.json, fan.json, C.npy, C0.npy
 python sens.py         # 5% / 7.5% returns and 70% / 90% gift shares
-python make_figures.py # writes report/figures/fig1.pdf and fig2.pdf
+python make_figures.py # draws an alternate version of Figures 1 and 2 (the report uses the PNGs in report/figures)
 ```
 
 ## Before you push a change

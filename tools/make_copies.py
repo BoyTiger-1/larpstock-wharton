@@ -17,10 +17,10 @@ s=s.replace('\\tnote{','\\par\\textit{Note.} \\textnormal{')
 s=s.replace(r'$-$\$',r'−\$').replace('$-$','−')
 s=re.sub(r'\\caption\*\{\\textbf\{([^}]*)\}\\\\ \\textit\{([^}]*)\}\}',lambda m:'\\par\\textbf{'+m.group(1)+'}\\par\\textit{'+m.group(2)+'}\\par',s)
 s=s.replace(r'\frac{\$50{,}000}',r'\frac{50{,}000}').replace(r'\sum_{k}\$50{,}000',r'\sum_{k}50{,}000').replace(r'\mathrm{FR}_t','FR_t')
-s=s.replace('figures/fig1.pdf','fig1.png').replace('figures/fig2.pdf','fig2.png')
+s=s.replace('figures/fig1.png','fig1.png').replace('figures/fig2.png','fig2.png').replace('figures/fig3.png','fig3.png')
 open(os.path.join(W,'pre.tex'),'w').write(s)
-for f in ('fig1','fig2'):
-    subprocess.run(['pdftoppm','-r','300','-png','-singlefile',os.path.join(ROOT,'report','figures',f+'.pdf'),os.path.join(W,f)],check=True)
+for f in ('fig1','fig2','fig3'):
+    shutil.copy(os.path.join(ROOT,'report','figures',f+'.png'),os.path.join(W,f+'.png'))
 subprocess.run(['pandoc','pre.tex','-t','markdown-simple_tables-multiline_tables-grid_tables-raw_html-native_divs-native_spans-bracketed_spans','--wrap=none','-o','body.md'],cwd=W,check=True)
 b=open(os.path.join(W,'body.md')).read()
 b=re.sub(r'\[([^]]*)\]\{\.nodecor\}',r'\1',b); b='\n'.join(l for l in b.split('\n') if not l.startswith(':::')); b=re.sub(r'\{#[^}]*\.unnumbered\}','',b)
