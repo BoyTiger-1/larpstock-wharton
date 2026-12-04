@@ -1,0 +1,40 @@
+Trading Note 1
+
+Trading Note 1
+Include the Trading Note exactly as it appears in WInS.
+We are buying this Treasury ETF to fund Laura’s first $50,000 operating payment, due Jan 1, 2033. It holds Treasuries maturing Dec 2032, so cash arrives before it is due. Prices move with rates, but we hold to maturity, so the payout is unaffected.
+Trading Note 1 Reflection
+For the Trading Note, please write a reflection of 100 words or fewer explaining: 
+
+Why your team made the investment decision. 
+How the decision aligned with your overall investment strategy. 
+How the trade supported your client's goals, objectives, or constraints.
+We have a liability on January 1, 2033, of $50,000 and the case requires funding with a high degree of certainty. We purchased a Treasury ETF which contains bonds that mature in December 2032, while cash-flow matching aligns the cash flows from this asset with the payment date of the liability. Treasuries have minimal credit risk and the price has duration risk, being sensitive to interest rate movements, but if held to maturity, rate movements don’t change the payout. We fund each liability this way and then invest any excess for growth. This gives the payment no equity risk.
+This value must be between 1 and 100 words.
+Trading Note 2
+
+Trading Note 2
+Include the Trading Note exactly as it appears in WInS.
+VTI covers the entire U.S. stock market. It is the main growth holding, meant to grow toward Laura’s 2033 facility contribution. It adds small and mid-size companies our S&P 500 funds miss. It can fall sharply, but that risk doesn’t affect the guaranteed payments.
+Trading Note 2 Reflection
+For the Trading Note, please write a reflection of 100 words or fewer explaining: 
+
+Why your team made the investment decision. 
+How the decision aligned with your overall investment strategy. 
+How the trade supported your client's goals, objectives, or constraints.
+The return-seeking asset in the portfolio is VTI. Since the ten liability guarantees are matched by the U.S. Treasuries, the remainder is exposed to the equity market to receive the equity risk premium, to contribute to Laura’s 2033 facility. A total U.S. stock index fund is selected instead of individual stocks to achieve diversification from idiosyncratic risk. Equity securities can experience significant declines in value, but these declines are not exposed to the guaranteed liabilities. Due to the caution in the case regarding full commitment, this amount is kept flexible until Laura provides a range in 2031.
+This value must be between 1 and 100 words.
+Trading Note 3
+
+Trading Note 3
+Include the Trading Note exactly as it appears in WInS.
+Selling 59 shares of VTI to test part of our strategy that includes us moving part of a stock into Treasuries for Laura’s facility contribution.
+Trading Note 3 Reflection
+For the Trading Note, please write a reflection of 100 words or fewer explaining: 
+
+Why your team made the investment decision. 
+How the decision aligned with your overall investment strategy. 
+How the trade supported your client's goals, objectives, or constraints.
+In 2031, Laura will need to give her co-sponsors a dollar range for her 2033 contribution. This range must have a low end that is sufficiently assured. Our floor plan includes moving some of the equity exposure to Treasuries before 2031. This will provide an assured low end and downside protection should a drawdown occur. This transaction is a small test of the rebalance and not a market view.
+This value must be between 1 and 100 words.
+ 

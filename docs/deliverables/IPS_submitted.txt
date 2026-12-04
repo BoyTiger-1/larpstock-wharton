@@ -1,0 +1,41 @@
+
+Investment Policy Statement
+Completed Nov 6 2026 08:57 AM (PST) Deadline: Nov 6 2026 02:00 PM (PST)
+Read only
+This task cannot be started at this time
+Investment Policy Statement
+An Investment Policy Statement (IPS) outlines an investor’s financial goals, risk tolerance, and guidelines for managing a portfolio. It helps investors stay focused on long-term objectives and make disciplined decisions during changing market conditions. Your investment strategy is the cornerstone of the Wharton Global High School Investment Competition, and your IPS is where you clearly articulate that strategy. Your strategy should explain how you will invest your client’s money to support their financial goals and future cash flow needs while managing risk and uncertainty. It should reflect your client’s goals, time horizons, liquidity needs, desired degree of funding certainty, and need for financial flexibility.
+1. Investment Strategy Elevator Pitch
+
+Quickly summarize your team’s investment strategy. (Maximum 50 words).
+
+Clearly communicate the central idea behind your approach and how it is designed to support your client’s financial goals and future funding needs.
+
+Before asking what money can earn, ask what it can afford to lose. Laura’s ten $50,000 payments can’t lose anything, so Treasuries timed to each due date cover them. Her facility gift can. Stocks grow it, shifting gains into Treasuries from 2029. Protect what’s promised and grow what’s possible.
+2. Investment Policy Statement
+
+Clearly explain your team’s investment strategy and the reasoning behind it. (Maximum 500 words )
+
+Your IPS should demonstrate how your strategy is tailored to your client’s financial goals, time horizons, and needs. Explain how your team will approach risk and return, liquidity, portfolio construction and diversification, and planned changes in the portfolio as future funding needs approach. 
+
+Your IPS should also establish your strategic approach to preparing for the operating commitment, managing the operating reserve’s asset composition over time, determining a responsible facility contribution, and preserving appropriate financial flexibility. 
+
+Focus on the strategy and decision-making framework that guide your portfolio rather than describing individual investments or presenting detailed financial calculations. 
+
+Your IPS should make it clear: 
+
+What your team is trying to accomplish for the client 
+
+Why your strategy is appropriate for the client and their financial goals 
+
+How your strategy balances growth, liquidity, funding reliability, risk, and financial flexibility 
+
+How your strategy will guide portfolio construction and investment decisions as the client’s needs change 
+
+How your approach will protect the required operating payments while supporting a responsible facility contribution 
+
+You do not need to address these points separately. Your goal is to present a clear, cohesive, and well-supported investment strategy. 
+
+The IPS is not expected to include final operating-reserve calculations, detailed portfolio projections, a final facility-contribution range, or the draft communication to co-sponsors. These elements will be developed and supported in the Final Report using the strategy established in the IPS. 
+
+Laura needs to fund two different contributions. First, the fixed $50,000 operational contributions between 2033 and 2042, which need to be funded with a high level of certainty from internal sources. Second, a facility contribution, which she will size in 2031 and contribute in 2033. We have separated the contributions so that if stocks perform badly, one contribution can fall but the other will remain unaffected. The operational contribution is invested in Treasuries that mature just before each payment date. Holding them to maturity ensures we receive their full value (cash-flow matching). Treasuries carry very little credit risk, and holding to maturity means rate changes have no impact. As the payments are fixed in dollar terms, we don’t need inflation-linked bonds or foreign currencies, which may add unnecessary risk. The funds are invested as soon as they are received in 2027 and 2028, as any shortfall in payments will cost more than we could earn by waiting. Each January we will check that the value of the reserve is at least equal to the value of the remaining payments, to allow for inflation. If not, we will first take the difference from the stock funds. After 2033, liquidity is not an issue, as each Treasury pays out as its payment becomes due. Only around a third of the portfolio is invested in stock funds, so this is the only area with real risk. As the payments are funded, Laura will be able to manage this. The investments are spread across broad funds covering the US, developed international and emerging markets, so no one country or company can sink the portfolio. It’s invested to generate the equity risk premium to fund the facility contribution. In 2031, Laura needs to give the co-sponsors a dollar range showing how much she will contribute in 2033 and how certain she is. The lower end of this range must hold even if stocks perform badly. From 2029 we will transfer an increasing share of the stock funds into Treasuries that mature before 2033. By 2031 we will have transferred most of the value and will not transfer back into stocks. Since we will know exactly what the Treasuries will pay, that sets the lower end of the range. The upper end depends on how the stocks perform, as they are volatile. We will only commit part of what we expect Laura to have so there is a buffer. If stocks perform well, Laura will contribute less than she would have if everything were invested in stocks, which is exactly what we want. We assume stocks will earn a premium over Treasuries but with large volatility. We will stress-test how the plan performs if stocks fall significantly, rates change, and so on. However, we will only make changes if the reserve isn’t enough or Laura’s circumstances change, relying otherwise on the flexibility of our investment strategy. The co-sponsors should be aware that it is a range, as we don’t know how the stocks will perform.

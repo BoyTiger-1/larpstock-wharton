@@ -1,0 +1,24 @@
+Trade Date	Type	Security Type	Symbol	Company Name	Qty	Price Paid	Commission	Amount	Curr./Exch	Comment	Actions
+11/02/2026 00:00	Dividends	Equities	IBTM	iShares Trust -...	2636	$0.07425	0	195.71	USD / 1.00000	Dividends	 
+11/02/2026 00:00	Dividends	Equities	IBTP	iShares Trust -...	1406	$0.08160	0	114.73	USD / 1.00000	Dividends	 
+11/02/2026 00:00	Dividends	Equities	IBTO	iShares Trust -...	1549	$0.08528	0	132.10	USD / 1.00000	Dividends	 
+11/02/2026 00:00	Dividends	Equities	IBTQ	iShares Trust -...	1355	$0.08465	0	114.70	USD / 1.00000	Dividends	 
+10/19/2026 12:04	Market - Buy	Equities	IBTM	iShares Trust -...	912	$21.87000	-25	-19,945.44	USD / 1.00000	n/a	
+10/19/2026 09:32	Market - Sell	Equities	VTI	Vanguard Group,...	-53	$375.88000	-25	19,921.64	USD / 1.00000	n/a	
+10/06/2026 09:35	Market - Buy	Equities	IBTQ	iShares Trust -...	64	$23.57000	-25	-1,508.48	USD / 1.00000	n/a	
+10/06/2026 09:34	Market - Buy	Equities	IBTP	iShares Trust -...	66	$24.00000	-25	-1,584.00	USD / 1.00000	n/a	
+10/06/2026 09:31	Market - Buy	Equities	IBTO	iShares Trust -...	72	$22.94000	-25	-1,651.68	USD / 1.00000	n/a	
+10/06/2026 09:31	Market - Buy	Equities	IBTM	iShares Trust -...	70	$21.72000	-25	-1,520.40	USD / 1.00000	n/a	
+10/05/2026 09:46	Market - Buy	Equities	IBTQ	iShares Trust -...	1291	$23.54000	-25	-30,390.14	USD / 1.00000	n/a	
+10/05/2026 09:44	Market - Buy	Equities	IBTP	iShares Trust -...	1340	$23.96000	-25	-32,106.40	USD / 1.00000	n/a	
+10/05/2026 09:42	Market - Buy	Equities	ADBE	Adobe Inc	21	$240.07000	-25	-5,041.47	USD / 1.00000	n/a	
+10/05/2026 09:41	Market - Buy	Equities	IBTM	iShares Trust -...	1654	$21.69000	-25	-35,875.26	USD / 1.00000	n/a	
+10/05/2026 09:33	Market - Buy	Equities	VTI	Vanguard Group,...	79	$378.14000	-25	-29,873.06	USD / 1.00000	n/a	
+10/05/2026 09:33	Market - Buy	Equities	PSO	Pearson plc - A...	278	$16.13000	-25	-4,484.14	USD / 1.00000	n/a	
+10/05/2026 09:33	Market - Buy	Equities	VWO	Vanguard Group,...	171	$60.34000	-25	-10,318.14	USD / 1.00000	n/a	
+10/05/2026 09:33	Market - Buy	Equities	VEA	Vanguard Group,...	503	$70.87000	-25	-35,647.61	USD / 1.00000	n/a	
+10/05/2026 09:33	Market - Buy	Equities	IBTO	iShares Trust -...	1477	$22.91000	-25	-33,838.07	USD / 1.00000	n/a	
+10/05/2026 09:30	Market - Buy	Bonds	B-T-4.750-15022037	T-BOND 4.75% 15...	29	$965.07567	-10	-28,172.12	USD / 1.00000	Settlement	
+10/05/2026 09:30	Market - Buy	Bonds	B-T-4.500-15022036	T-BOND 4.500% 1...	29	$1,030.71671	-10	-30,065.98	USD / 1.00000	Settlement	
+10/02/2026 14:15	Market - Buy	Equities	VOO	Vanguard Group,...	10	$707.01000	-25	-7,070.10	USD / 1.00000	n/a	
+10/01/2026 12:08	Market - Buy	Equities	SPY	SSgA Active Tru...	10	$761.00000	-25	-7,610.00	USD / 1.00000	n/a	
