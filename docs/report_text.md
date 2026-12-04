@@ -258,7 +258,7 @@ We originally aimed for maximum returns, but the case changed our approach. Not 
 
 We each took responsibility for a different area. Ronit allocated Treasuries to payments. Rayan calculated the operating reserve value using the yield curve. Vyom constructed and tested our simulation. Shaurya executed our WInS trading. Sujan produced the figures and edited our report. Nishad undertook research and drafted co-sponsor language.
 
-Our greatest debate concerned whether to include substantial numbers of large AI and technology stocks. At the time, Tesla had a price-to-expected-earnings ratio of around 159 (24/7 Wall St., 2026), and our index funds already contain the largest technology firms, so including further such stocks would unnecessarily increase concentration risk for Laura.
+Our greatest debate concerned whether to include substantial numbers of large AI and technology stocks. At the time, Tesla had a price-to-expected-earnings ratio of around 159 (Jadeja, 2026), and our index funds already contain the largest technology firms, so including further such stocks would unnecessarily increase concentration risk for Laura.
 
 Other early insights also informed our final strategy. Our first Treasury purchase left us around \$6,300 short of target; we rectified this the following day, hence the January funded ratio check in our plan. We also opted not to trade late October's tech swings, as this would have been short-term betting. Finally, as STRIPS are prohibited, we created a contingency to uphold our IPS commitment to replenish the reserve if reinvested interest falls short.
 
@@ -268,17 +268,17 @@ BlackRock. (2026). *iShares iBonds Dec 2032 Term Treasury ETF (IBTM)* \[Fund ove
 
 Board of Governors of the Federal Reserve System. (2026, November 6). *Selected interest rates (daily): H.15*. <https://www.federalreserve.gov/releases/h15/>
 
-Damodaran, A. (2026). *Historical returns on stocks, bonds and bills: 1928–2025* \[Data set\]. NYU Stern School of Business. <https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html>
+Damodaran, A. (2026). *Historical returns on stocks, bonds and bills: 1928–2024* \[Data set\]. NYU Stern School of Business. <https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html>
+
+Jadeja, V. (2026, October 15). *Tesla stock has a huge valuation. Here's what it would take to justify it*. 24/7 Wall St. <https://247wallst.com/investing/2026/10/15/tesla-stock-has-a-huge-valuation-heres-what-it-would-take-to-justify-it/>
 
 J.P. Morgan Asset Management. (2026). *2027 long-term capital market assumptions: Executive summary*. <https://am.jpmorgan.com/sg/en/asset-management/institutional/insights/portfolio-insights/ltcma/executive-summary/>
 
-Pan, T., & Kao, E. (2026, October 28). Taiwan inflation could rise if energy subsidies end: Central bank. *Focus Taiwan*. <https://focustaiwan.tw/business/202610280018>
+Pan, T.-Y., & Kao, E. (2026, October 28). Taiwan inflation could rise if energy subsidies end: Central bank. *Focus Taiwan*. <https://focustaiwan.tw/business/202610280018>
 
 Stock-Trak. (2026). *WInS portfolio simulation: Account Edgar2-10477625 positions, portfolio summary, and transaction history* \[Unpublished platform data\]. Wharton Global Youth Program.
 
-24/7 Wall St. (2026, October 15). *Tesla stock has a huge valuation. Here's what it would take to justify it*. <https://247wallst.com/investing/2026/10/15/tesla-stock-has-a-huge-valuation-heres-what-it-would-take-to-justify-it/>
-
-Vanguard. (2026). *Vanguard economic and market outlook: Return forecasts*. <https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html>
+Vanguard. (2026). *Vanguard Capital Markets Model forecasts*. <https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html>
 
 Wharton Global Youth Program. (2026a). *Final report requirements* \[Competition guide\]. University of Pennsylvania.
 
